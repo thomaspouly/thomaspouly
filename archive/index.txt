@@ -1,0 +1,28 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/18kiagtos-5k3.js"
+3:I[75961,["$2"],"SiteChrome"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+a:"/_next/static/chunks/28evl-m47c-2h.js"
+b:"/_next/static/chunks/2mxjhw3qws04z.js"
+c:I[43037,["$2","$a","$b"],"ArchiveIndex"]
+d:I[97367,["$2"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2"],"$13"]
+16:I[68027,["$2"],"default",1]
+:HL["/_next/static/chunks/0z7xl_tfionai.css","style"]
+:HL["/_next/static/media/07a39a8a4660cc7c-s.p.0r6juujl39pe6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/_next/static/media/605ce01b664af129-s.p.0wgildi0cnwt9.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+8:X
+9:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","className":"archive page-shell","children":[["$","header",null,{"className":"blog-index__header","data-reveal-children":"","children":[["$","p",null,{"className":"blog-kicker","children":"Archives"}],["$","h1",null,{"children":"Publications."}],["$","p",null,{"className":"blog-index__intro","children":"Chaque image, dans l’ordre où elle a été publiée."}]]}],["$","$Lc",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/28evl-m47c-2h.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/_next/static/chunks/2mxjhw3qws04z.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+7:[["children",{"s":"archive","h":512,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$8"},"c":"$Q9"}]]
+0:{"P":null,"c":["","archive",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0z7xl_tfionai.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/_next/static/chunks/18kiagtos-5k3.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"fr","data-theme":"dark","className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{localStorage.removeItem(\"tp-cms-live\")}catch(e){}"}}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"main","className":"not-found page-shell","children":[["$","p",null,{"children":"404 / Not found"}],["$","h1",null,{"children":"This page has left the frame."}],["$","$L6",null,{"href":"/","children":"Return to the work"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0z7xl_tfionai.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"9IOkMbZLrevxrQynXLZ64"}
+8:C
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#080808"}]]
+17:I[54500,["$2"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"Archives — Thomas Pouly"}],["$","meta","1",{"name":"description","content":"Publications photographiques, classées par date."}],["$","meta","2",{"name":"application-name","content":"Thomas Pouly"}],["$","meta","3",{"property":"og:title","content":"Thomas Pouly — Photographe"}],["$","meta","4",{"property":"og:description","content":"Photography and stuffs"}],["$","meta","5",{"property":"og:site_name","content":"Thomas Pouly"}],["$","meta","6",{"property":"og:locale","content":"fr_FR"}],["$","meta","7",{"property":"og:image","content":"https://thomaspouly.com/images/tidal.webp"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","10",{"name":"twitter:title","content":"Thomas Pouly — Photographe"}],["$","meta","11",{"name":"twitter:description","content":"Photography and stuffs"}],["$","meta","12",{"name":"twitter:image","content":"https://thomaspouly.com/images/tidal.webp"}],["$","link","13",{"rel":"icon","href":"/favicon.ico?favicon.0_9d4t3wgxufw.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","14",{"rel":"icon","href":"/icon.svg?icon.1m8uqgnvrmub8.svg","sizes":"any","type":"image/svg+xml"}],["$","$L17","15",{}]]

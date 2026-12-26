@@ -1,0 +1,33 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/18kiagtos-5k3.js"
+3:I[75961,["$2"],"SiteChrome"]
+4:I[39756,["$2"],"default"]
+5:I[37457,["$2"],"default"]
+6:I[22016,["$2"],""]
+f:"/_next/static/chunks/24y612_ijzpbv.js"
+10:"/_next/static/chunks/2mxjhw3qws04z.js"
+11:I[22907,["$2","$f","$10"],"ProjectDocument"]
+12:I[97367,["$2"],"OutletBoundary"]
+13:"$Sreact.suspense"
+16:"ViewportBoundary"
+17:I[97367,["$2"],"$16"]
+18:"MetadataBoundary"
+19:I[97367,["$2"],"$18"]
+1a:I[54500,["$2"],"IconMark"]
+:HL["/_next/static/chunks/0z7xl_tfionai.css","style"]
+8:X
+b:X
+b:C
+e:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L11",null,{"slug":"exuvies","project":{"slug":"exuvies","title":"Exuvies","year":2026,"category":"livre","location":"","description":"« En deçà, on sera à l'extérieur ; au-delà, à l'intérieur ; mais il se peut encore que l'on reste sur le seuil — ni dedans ni dehors, à moins que ce ne soit les deux à la fois — car à la différence d'une simple ligne géométrique, un seuil possède une aire, une superficie. [...] C'est un espace intermédiaire, voire une zone d'indistinction, le lieu à la fois d'une démarcation et d'une transition. »\n\n\n— Grégoire Chamayou, *Qu'est-ce qu'un seuil ?*","image":"/images/exuvies-1797758861812-0.jpg","alt":"21_3.jpg","focal":"50% 50%","additionalImages":[],"visible":true,"featured":false,"order":1,"media":"pdf","video":"","body":"","pdf":"/pdfs/solitude.pdf"}}],[["$","script","script-0",{"src":"/_next/static/chunks/24y612_ijzpbv.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/2mxjhw3qws04z.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$8"}}]]
+c:[["children",{"s":{"n":"slug","t":"d","k":"exuvies","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@d","v":"$b","s":"$8"},"c":"$Qe"}]]
+9:[["children",{"s":"projets","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}]}]]}],"p":"$@a","v":"$b","s":"$8"},"c":"$Qc"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0z7xl_tfionai.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/18kiagtos-5k3.js","async":true}]],["$","html",null,{"lang":"fr","data-theme":"dark","className":"T19VSG_variable _8Li5zG_variable antialiased","children":["$","body",null,{"children":[["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{localStorage.removeItem(\"tp-cms-live\")}catch(e){}"}}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","template":["$","$L5",null,{}],"notFound":[["$","main",null,{"id":"main","className":"not-found page-shell","children":[["$","p",null,{"children":"404 / Not found"}],["$","h1",null,{"children":"This page has left the frame."}],["$","$L6",null,{"href":"/","children":"Return to the work"}]]}],[]]}]}]]}]}]]}],"p":"$@7","v":null,"s":"$8"},"c":"$Q9"},"h":{"r":["$","$1","h",{"children":[null,["$","$L17",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#080808"}]]}],["$","$L19",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Exuvies — Thomas Pouly"}],["$","meta","1",{"name":"description","content":"« En deçà, on sera à l'extérieur ; au-delà, à l'intérieur ; mais il se peut encore que l'on reste sur le seuil — ni dedans ni dehors, à moins que ce ne soit les deux à la fois — car à la différence d'une simple ligne géométrique, un seuil possède une aire, une superficie. [...] C'est un espace intermédiaire, voire une zone d'indistinction, le lieu à la fois d'une démarcation et d'une transition. »\n\n\n— Grégoire Chamayou, *Qu'est-ce qu'un seuil ?*"}],["$","meta","2",{"name":"application-name","content":"Thomas Pouly"}],["$","meta","3",{"property":"og:title","content":"Exuvies"}],["$","meta","4",{"property":"og:description","content":"« En deçà, on sera à l'extérieur ; au-delà, à l'intérieur ; mais il se peut encore que l'on reste sur le seuil — ni dedans ni dehors, à moins que ce ne soit les deux à la fois — car à la différence d'une simple ligne géométrique, un seuil possède une aire, une superficie. [...] C'est un espace intermédiaire, voire une zone d'indistinction, le lieu à la fois d'une démarcation et d'une transition. »\n\n\n— Grégoire Chamayou, *Qu'est-ce qu'un seuil ?*"}],["$","meta","5",{"property":"og:image","content":"https://thomaspouly.com/images/exuvies-1797758861812-0.jpg"}],["$","meta","6",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","7",{"name":"twitter:title","content":"Exuvies"}],["$","meta","8",{"name":"twitter:description","content":"« En deçà, on sera à l'extérieur ; au-delà, à l'intérieur ; mais il se peut encore que l'on reste sur le seuil — ni dedans ni dehors, à moins que ce ne soit les deux à la fois — car à la différence d'une simple ligne géométrique, un seuil possède une aire, une superficie. [...] C'est un espace intermédiaire, voire une zone d'indistinction, le lieu à la fois d'une démarcation et d'une transition. »\n\n\n— Grégoire Chamayou, *Qu'est-ce qu'un seuil ?*"}],["$","meta","9",{"name":"twitter:image","content":"https://thomaspouly.com/images/exuvies-1797758861812-0.jpg"}],["$","link","10",{"rel":"icon","href":"/favicon.ico?favicon.0_9d4t3wgxufw.ico","sizes":"32x32","type":"image/x-icon"}],["$","link","11",{"rel":"icon","href":"/icon.svg?icon.1m8uqgnvrmub8.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1a","12",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1b","v":null,"s":"$8"}},"u":"$@1c","b":"9IOkMbZLrevxrQynXLZ64"}
+14:null
+8:300
+1c:true
+8:C
+d:"$undefined"
+a:"$undefined"
+7:"$undefined"
+1b:"$undefined"
+15:"$undefined"
